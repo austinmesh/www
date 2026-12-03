@@ -1,12 +1,12 @@
-# Austin Mesh
+# SC Mesh
 
-Source for [www.austinmesh.org](https://www.austinmesh.org).
+Source for [www.scmesh.us](https://www.scmesh.us).
 
-## What is Austin Mesh?
+## What is SC Mesh?
 
-Austin Mesh is a volunteer-run, non-commercial community building a free, off-grid text-messaging network across Austin, Texas. We deploy long-range LoRa radios (primarily [MeshCore](https://meshcore.co.uk) and [Meshtastic](https://meshtastic.org)) on rooftops, hilltops, and partner sites so anyone with a compatible handheld can send messages without cell service, internet, or grid power.
+SC Mesh is a volunteer-run, non-commercial community building a free, off-grid text-messaging network across South Carolina. We deploy long-range LoRa radios (primarily [MeshCore](https://meshcore.io) and [Meshtastic](https://meshtastic.org)) on rooftops, hilltops, and partner sites so anyone with a compatible handheld can send messages without cell service, internet, or grid power.
 
-The site documents what the network is, how to join, which devices work, and what we've learned along the way. We aren't selling anything and we don't track you. [Privacy page](https://www.austinmesh.org/privacy/).
+The site documents what the network is, how to join, which devices work, and what we've learned along the way. We aren't selling anything and we don't track you. [Privacy page to be added].
 
 ## What is this repo?
 
@@ -70,7 +70,7 @@ The `/projects/` section is for community writeups of anything you've built for 
 
 ### Reporting issues
 
-Use [GitHub Issues](https://github.com/austinmesh/www/issues) for bugs in the site itself. For questions about the network, joining, or hosting a node, we prefer that you join the Discord (link in the site footer).
+Use [GitHub Issues](https://github.com/a52bUS/www.scmesh.us/issues) for bugs in the site itself. For questions about the network, joining, or hosting a node, we prefer that you join the Discord (link in the site footer).
 
 ## License
 
