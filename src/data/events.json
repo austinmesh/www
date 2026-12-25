@@ -1,3 +1,15 @@
 {
-  "events": []
+  "events": [
+    {
+      "id": "1585716767165120694",
+      "name": "NW Afternoon Hangout",
+      "description": "Hang out, talk mesh, show off your new Christmas nodes\nSlackers Brewing Co\n12233 Ranch Rd 620 N #204, Austin, TX 78750",
+      "location": "Slackers Brewing Co 620/Lake Creek",
+      "startsAtIso": "2027-01-02T21:00:00+00:00",
+      "endsAtIso": "2027-01-02T23:00:00+00:00",
+      "startsAtDisplay": "Saturday, January 2, 2027 at 3:00 PM CST",
+      "startsAtShort": "1/2",
+      "link": "https://discord.com/events/1204595620204249138/1585716767165120694"
+    }
+  ]
 }
